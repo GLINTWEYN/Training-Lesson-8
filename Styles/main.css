@@ -1,0 +1,61 @@
+.img {
+    margin-top: 50px;
+    justify-self: center;
+}
+
+.button_img{
+    width: 260px;
+}
+
+.button {
+    width: 250px;
+    height: 150px;
+    /* background-color: rgb(255, 247, 214) ; */
+    background-color: transparent;
+    border: none;
+}
+
+.position_buttons {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 250px 250px 250px;
+    justify-content: center;
+    gap: 15px;
+    
+}
+
+.restart {
+    width: 250px;
+    height: 150px;
+    grid-column: 2;
+    font-size: 35px;
+    background-color: rgb(255, 213, 128);
+    color: rgb(168, 104, 51) ;
+    border: none;
+}
+
+.feed {
+    width: 250px;
+    height: 150px;
+    grid-column: 2;
+    font-size: 35px;
+    background-color: rgb(255, 213, 128);
+    color: rgb(168, 104, 51) ;
+    border: none;
+}
+
+h1 {
+    font-size: 55px;
+    color:rgb(168, 104, 51) ;
+    justify-self: center;
+}
+
+header {
+    background-color:rgb(255, 213, 128) ;
+    padding: 15px;
+}
+
+body {
+    background-color: rgb(255, 247, 214);
+    margin: 0;
+}

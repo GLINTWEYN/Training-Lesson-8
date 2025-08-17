@@ -1,0 +1,86 @@
+/* изменение стиля для выбора еды */
+
+/* Выбор что не нравиться коту: */
+.little_shit_button {
+    width: 250px;
+    height: 150px;
+    background-color: rgb(91, 173, 91) ;
+    color:rgb(29, 85, 29);
+    border: none;
+}
+
+.little_shit_header {
+    background-color:rgb(91, 173, 91) ;
+    padding: 15px;
+}
+
+.little_shit_h1 {
+    font-size: 55px;
+    color:rgb(29, 85, 29) ;
+    justify-self: center;
+}
+
+/* Выбор что нравиться коту: */
+.little_love_button {
+    width: 250px;
+    height: 150px;
+    background-color: rgb(252, 165, 230) ;
+    color: rgb(172, 50, 141);
+    border: none;
+    
+}
+
+.little_love_header {
+    background-color:rgb(252, 142, 233) ;
+    padding: 15px;
+}
+
+.little_love_h1 {
+    font-size: 55px;
+    color:rgb(172, 50, 141) ;
+    justify-self: center;
+}
+
+/* Изменение стиля для кормления: */
+
+/* Выбор что нравиться коту: */
+.love_button {
+    width: 250px;
+    height: 150px;
+    background-color: rgb(226, 36, 179) ;
+    color: rgb(95, 11, 74);
+    border: none;
+    
+}
+
+.love_header {
+    background-color:rgb(226, 36, 179) ;
+    padding: 15px;
+}
+
+.love_h1 {
+    font-size: 55px;
+    color:rgb(95, 11, 74);
+    justify-self: center;
+}
+
+/* Не нравиться */
+
+.shit_button {
+    width: 250px;
+    height: 150px;
+    background-color: rgb(36, 131, 36) ;
+    color:rgb(8, 46, 8);
+    border: none;
+}
+
+.shit_header {
+    background-color:rgb(36, 131, 36) ;
+    padding: 15px;
+}
+
+.shit_h1 {
+    font-size: 55px;
+    color:rgb(8, 46, 8);
+    justify-self: center;
+}
